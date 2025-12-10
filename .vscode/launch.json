@@ -1,0 +1,13 @@
+{
+  "version": "0.2.0",
+  "configurations": [
+    {
+      "name": "C/C++ Runner: Debug Session",
+      "type": "lldb",
+      "request": "launch",
+      "args": [],
+      "cwd": "/Users/tomvaroux/Desktop/minishell/git_my_mshell_251210",
+      "program": "/Users/tomvaroux/Desktop/minishell/git_my_mshell_251210/build/Debug/outDebug"
+    }
+  ]
+}
